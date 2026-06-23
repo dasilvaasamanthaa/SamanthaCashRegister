@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">SamanthaCashRegister</string>
+    <string name="btn_0">0</string>
+    <string name="btn_1">1</string>
+    <string name="btn_2">2</string>
+    <string name="btn_3">3</string>
+    <string name="btn_4">4</string>
+    <string name="btn_5">5</string>
+    <string name="btn_6">6</string>
+    <string name="btn_7">7</string>
+    <string name="btn_8">8</string>
+    <string name="btn_9">9</string>
+    <string name="btn_clear">C</string>
+    <string name="buy">BUY</string>
+    <string name="history">History</string>
+    <string name="manager">Manager</string>
+    <string name="product_type">Product Type</string>
+    <string name="quantity">Quantity: 0</string>
+    <string name="store_name">Sam\'s Convenience</string>
+    <string name="total">Total: $0.00</string>
+    <style name="Base.Theme.SamanthaCashRegister" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.SamanthaCashRegister" parent="Base.Theme.SamanthaCashRegister"/>
+</resources>
