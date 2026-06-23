@@ -1,4 +1,4 @@
-#Tue Jun 23 13:32:50 EDT 2026
+#Tue Jun 23 16:24:33 EDT 2026
 base.0=C\:\\Users\\dasil\\AndroidStudioProjects\\SamanthaCashRegister\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
 base.1=C\:\\Users\\dasil\\AndroidStudioProjects\\SamanthaCashRegister\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
 base.2=C\:\\Users\\dasil\\AndroidStudioProjects\\SamanthaCashRegister\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\3\\classes.dex

@@ -16,12 +16,12 @@
         "source": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-main-42:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-debug-40:\\layout_activity_history_details.xml.flat",
-        "source": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-main-42:\\layout\\activity_history_details.xml"
-    },
-    {
         "merged": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-debug-40:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
         "source": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-main-42:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-debug-40:\\layout_activity_history_details.xml.flat",
+        "source": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-main-42:\\layout\\activity_history_details.xml"
     },
     {
         "merged": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-debug-40:\\layout_activity_main.xml.flat",
@@ -46,6 +46,10 @@
     {
         "merged": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-debug-40:\\drawable_store_logo.png.flat",
         "source": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-main-42:\\drawable\\store_logo.png"
+    },
+    {
+        "merged": "com.example.samanthacashregister.app-debug-40:/layout_history_row.xml.flat",
+        "source": "com.example.samanthacashregister.app-main-42:/layout/history_row.xml"
     },
     {
         "merged": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-debug-40:\\drawable_ic_launcher_foreground.xml.flat",
@@ -80,8 +84,8 @@
         "source": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-main-42:\\mipmap-xhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "com.example.samanthacashregister.app-debug-40:/layout_activity_history.xml.flat",
-        "source": "com.example.samanthacashregister.app-main-42:/layout/activity_history.xml"
+        "merged": "com.example.samanthacashregister.app-debug-40:/layout_activity_manager.xml.flat",
+        "source": "com.example.samanthacashregister.app-main-42:/layout/activity_manager.xml"
     },
     {
         "merged": "C:\\Users\\dasil\\.gradle\\daemon\\9.4.1\\com.example.samanthacashregister.app-debug-40:\\layout_activity_restock.xml.flat",
